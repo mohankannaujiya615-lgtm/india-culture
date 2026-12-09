@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>India Culture - भारत की संस्कृति</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#fffaf2;color:#292929}
+header{background:linear-gradient(120deg,#ff8c00,#fff,#138808);padding:28px 15px;text-align:center}
+header h1{margin:0;font-size:32px;color:#173b27}
+header p{margin:9px 0;color:#333}
+nav{background:#173b27;padding:13px;text-align:center;position:sticky;top:0;z-index:5}
+nav a{color:white;text-decoration:none;margin:0 10px;font-weight:bold}
+button{border:0;padding:10px 16px;border-radius:8px;cursor:pointer;font-weight:bold}
+.lang{background:#fff;color:#173b27}
+.hero{text-align:center;padding:35px 15px;background:#f6ead5}
+.hero h2{font-size:27px;color:#a64b00}
+.hero p{max-width:700px;margin:auto;line-height:1.7}
+.search{display:block;width:90%;max-width:600px;margin:20px auto;padding:14px;border:1px solid #bbb;border-radius:10px;font-size:16px}
+.container{max-width:1100px;margin:auto;padding:20px}
+.section-title{text-align:center;color:#a64b00;margin:30px 0 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:white;border-radius:13px;padding:18px;box-shadow:0 3px 12px #00000012;border:1px solid #eee}
+.card .emoji{font-size:35px}
+.card h3{color:#17643a;margin:10px 0}
+.card p{line-height:1.6;margin:7px 0}
+.tag{display:inline-block;background:#fff0d9;padding:5px 8px;border-radius:6px;margin:4px 3px 0 0;font-size:12px}
+.info{background:#eaf4eb;padding:22px;border-radius:12px;line-height:1.8}
+footer{background:#173b27;color:white;text-align:center;padding:25px;margin-top:35px}
+footer p{margin:8px}
+.hidden{display:none}
+@media(max-width:600px){
+header h1{font-size:25px}
+nav a{display:inline-block;margin:5px;font-size:13px}
+.hero h2{font-size:23px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>🇮🇳 India Culture</h1>
+<p id="subtitle">भारत की संस्कृति • हमारी विरासत • हमारी पहचान</p>
+<button class="lang" onclick="toggleLanguage()">हिंदी / English</button>
+</header>
+
+<nav>
+<a href="#home" id="navHome">होम</a>
+<a href="#states" id="navStates">राज्य और संस्कृति</a>
+<a href="#about" id="navAbout">हमारे बारे में</a>
+</nav>
+
+<section class="hero" id="home">
+<h2 id="heroTitle">एक भारत, अनेक संस्कृतियाँ</h2>
+<p id="heroText">भारत अपनी विविध भाषाओं, त्योहारों, भोजन, पहनावे, संगीत, नृत्य और ऐतिहासिक विरासत के लिए जाना जाता है। आइए भारत की संस्कृति को जानें।</p>
+</section>
+
+<input class="search" id="search" type="search"
+placeholder="राज्य या संस्कृति खोजें...">
+
+<main class="container" id="states">
+<h2 class="section-title" id="stateTitle">भारत के 28 राज्य और 8 केंद्रशासित प्रदेश</h2>
+<div class="grid" id="stateGrid"></div>
+<p id="noResult" class="hidden">कोई परिणाम नहीं मिला।</p>
+
+<h2 class="section-title" id="otherTitle">भारत की सांस्कृतिक विरासत</h2>
+<div class="grid">
+<div class="card"><div class="emoji">🎉</div><h3 id="festivalTitle">त्योहार</h3><p id="festivalText">दीवाली, होली, ईद, क्रिसमस, पोंगल, बिहू और ओणम जैसे त्योहार भारत की विविधता दिखाते हैं।</p></div>
+<div class="card"><div class="emoji">💃</div><h3 id="danceTitle">नृत्य और संगीत</h3><p id="danceText">भरतनाट्यम, कथक, ओडिसी, कथकली, गरबा और भांगड़ा भारत की प्रसिद्ध कलाएँ हैं।</p></div>
+<div class="card"><div class="emoji">🍛</div><h3 id="foodTitle">भारतीय भोजन</h3><p id="foodText">भारत में हर क्षेत्र के अपने खास व्यंजन, मसाले और पकाने की परंपराएँ हैं।</p></div>
+<div class="card"><div class="emoji">🎨</div><h3 id="artTitle">कला और हस्तशिल्प</h3><p id="artText">मधुबनी, वारली, पट्टचित्र, कश्मीर की कढ़ाई और विभिन्न हस्तकलाएँ हमारी विरासत हैं।</p></div>
+</div>
+
+<h2 class="section-title" id="about">हमारे बारे में</h2>
+<div class="info">
+<p id="aboutText">India Culture का उद्देश्य भारत की संस्कृति, परंपराओं और विरासत के बारे में जानकारी देना है। यह एक शैक्षिक वेबसाइट है।</p>
+<p><b>जय हिन्द! 🇮🇳</b></p>
+</div>
+</main>
+
+<footer>
+<p>© 2026 India Culture</p>
+<p id="footerText">भारत की संस्कृति • हमारी पहचान</p>
+</footer>
+
+<script>
+let language = "hi";
+
+const places = [
+["Andhra Pradesh","आंध्र प्रदेश","🌶️","कुचिपुड़ी","पोंगल, उगादी","पुलिहोरा","Kuchipudi","Ugadi","Pulihora"],
+["Arunachal Pradesh","अरुणाचल प्रदेश","🏔️","लोक नृत्य","लोसार, सोलुंग","थुकपा","Folk dances","Losar, Solung","Thukpa"],
+["Assam","असम","🫖","बिहू नृत्य","बिहू","खार","Bihu dance","Bihu","Khar"],
+["Bihar","बिहार","🎨","मधुबनी कला","छठ पूजा","लिट्टी चोखा","Madhubani art","Chhath Puja","Litti Chokha"],
+["Chhattisgarh","छत्तीसगढ़","🌳","पंथी नृत्य","बस्तर दशहरा","चीला","Panthi dance","Bastar Dussehra","Chila"],
+["Goa","गोवा","🏖️","फुगड़ी","गोवा कार्निवल","फिश करी","Fugdi","Goa Carnival","Fish curry"],
+["Gujarat","गुजरात","🪁","गरबा","नवरात्रि","ढोकला","Garba","Navratri","Dhokla"],
+["Haryana","हरियाणा","🐂","फाग नृत्य","तीज","बाजरे की रोटी","Phag dance","Teej","Bajra roti"],
+["Himachal Pradesh","हिमाचल प्रदेश","🏔️","नाटी","कुल्लू दशहरा","धाम","Nati","Kullu Dussehra","Dham"],
+["Jharkhand","झारखंड","🌿","छऊ नृत्य","सरहुल","धुस्का","Chhau dance","Sarhul","Dhuska"],
+["Karnataka","कर्नाटक","🏛️","यक्षगान","मैसूर दशहरा","बिसी बेले भात","Yakshagana","Mysuru Dasara","Bisi Bele Bath"],
+["Kerala","केरल","🌴","कथकली","ओणम","अप्पम","Kathakali","Onam","Appam"],
+["Madhya Pradesh","मध्य प्रदेश","🐅","गोंड कला","भगोरिया","दाल बाफला","Gond art","Bhagoria","Dal Bafla"],
+["Maharashtra","महाराष्ट्र","🥁","लावणी","गणेश चतुर्थी","वड़ा पाव","Lavani","Ganesh Chaturthi","Vada Pav"],
+["Manipur","मणिपुर","🌺","मणिपुरी नृत्य","याओशांग","इरोम्बा","Manipuri dance","Yaoshang","Eromba"],
+["Meghalaya","मेघालय","🌧️","वांगला नृत्य","वांगला","जादोह","Wangala dance","Wangala","Jadoh"],
+["Mizoram","मिजोरम","🎋","चेराव नृत्य","चपचार कुट","बाई","Cheraw dance","Chapchar Kut","Bai"],
+["Nagaland","नागालैंड","🪶","लोक नृत्य","हॉर्नबिल उत्सव","स्मोक्ड मीट","Folk dances","Hornbill Festival","Smoked meat"],
+["Odisha","ओडिशा","🛕","ओडिसी","रथ यात्रा","दालमा","Odissi","Rath Yatra","Dalma"],
+["Punjab","पंजाब","🥁","भांगड़ा","बैसाखी","मक्के की रोटी","Bhangra","Baisakhi","Makki di roti"],
+["Rajasthan","राजस्थान","🐪","घूमर","तीज","दाल बाटी चूरमा","Ghoomar","Teej","Dal Baati Churma"],
+["Sikkim","सिक्किम","⛰️","सिंघी छम","लोसार","मोमो","Singhi Chham","Losar","Momo"],
+["Tamil Nadu","तमिलनाडु","🪷","भरतनाट्यम","पोंगल","इडली","Bharatanatyam","Pongal","Idli"],
+["Telangana","तेलंगाना","💎","पेरिनी नृत्य","बथुकम्मा","हैदराबादी बिरयानी","Perini dance","Bathukamma","Hyderabadi Biryani"],
+["Tripura","त्रिपुरा","🌺","होजागिरी","खारची पूजा","मुई बोरोक","Hojagiri","Kharchi Puja","Mui Borok"],
+["Uttar Pradesh","उत्तर प्रदेश","🕌","कथक","होली, दीपावली","कचौड़ी","Kathak","Holi, Diwali","Kachori"],
+["Uttarakhand","उत्तराखंड","🏞️","छोलिया","हरेला","काफुली","Chholiya","Harela","Kafuli"],
+["West Bengal","पश्चिम बंगाल","🐟","पुरुलिया छऊ","दुर्गा पूजा","माछेर झोल","Purulia Chhau","Durga Puja","Macher Jhol"],
+
+["Andaman and Nicobar Islands","अंडमान और निकोबार द्वीपसमूह","🏝️","द्वीपीय लोक परंपराएँ","द्वीपीय उत्सव","समुद्री भोजन","Island folk traditions","Island festivals","Seafood"],
+["Chandigarh","चंडीगढ़","🌳","पंजाबी लोक कला","बैसाखी","छोले भटूरे","Punjabi folk art","Baisakhi","Chole Bhature"],
+["Dadra and Nagar Haveli and Daman and Diu","दादरा और नगर हवेली और दमन और दीव","🌊","तारपा नृत्य","नारियल पूर्णिमा","समुद्री भोजन","Tarpa dance","Coconut festival","Seafood"],
+["Delhi","दिल्ली","🏛️","विभिन्न लोक कलाएँ","दीवाली, ईद","चाट","Various folk arts","Diwali, Eid","Chaat"],
+["Jammu and Kashmir","जम्मू और कश्मीर","❄️","रौफ नृत्य","ट्यूलिप उत्सव","वाज़वान","Rouf dance","Tulip Festival","Wazwan"],
+["Ladakh","लद्दाख","🏔️","छम नृत्य","हेमिस उत्सव","थुकपा","Cham dance","Hemis Festival","Thukpa"],
+["Lakshadweep","लक्षद्वीप","🐠","लावा नृत्य","ईद","नारियल और मछली के व्यंजन","Lava dance","Eid","Coconut and fish dishes"],
+["Puducherry","पुडुचेरी","🏖️","तमिल लोक कला","पोंगल","डोसा","Tamil folk art","Pongal","Dosa"]
+];
+
+function render(){
+ const grid=document.getElementById("stateGrid");
+ const q=document.getElementById("search").value.toLowerCase();
+ grid.innerHTML="";
+ let count=0;
+ places.forEach(p=>{
+  const values=language==="hi"?[p[1],p[3],p[4],p[5]]:[p[0],p[6],p[7],p[8]];
+  const searchable=p.join(" ").toLowerCase();
+  if(q && !searchable.includes(q)) return;
+  count++;
+  const card=document.createElement("div");
+  card.className="card";
+  const emoji=document.createElement("div");
+  emoji.className="emoji";
+  emoji.textContent=p[2];
+  const title=document.createElement("h3");
+  title.textContent=values[0] || (language==="hi"?p[1]:p[0]);
+  const dance=document.createElement("p");
+  dance.textContent=(language==="hi"?"🎭 नृत्य / कला: ":"🎭 Dance / Art: ")+values[1];
+  const festival=document.createElement("p");
+  festival.textContent=(language==="hi"?"🎉 त्योहार: ":"🎉 Festival: ")+values[2];
+  const food=document.createElement("p");
+  food.textContent=(language==="hi"?"🍲 भोजन: ":"🍲 Food: ")+values[3];
+  card.append(emoji,title,dance,festival,food);
+  grid.appendChild(card);
+ });
+ document.getElementById("noResult").classList.toggle("hidden",count!==0);
+}
+function toggleLanguage(){
+ language=language==="hi"?"en":"hi";
+ const hi=language==="hi";
+ document.documentElement.lang=language;
+ document.getElementById("subtitle").textContent=hi?"भारत की संस्कृति • हमारी विरासत • हमारी पहचान":"Indian Culture • Our Heritage • Our Identity";
+ document.querySelector(".lang").textContent=hi?"हिंदी / English":"English / Hindi";
+ document.getElementById("navHome").textContent=hi?"होम":"Home";
+ document.getElementById("navStates").textContent=hi?"राज्य और संस्कृति":"States & Culture";
+ document.getElementById("navAbout").textContent=hi?"हमारे बारे में":"About Us";
+ document.getElementById("heroTitle").textContent=hi?"एक भारत, अनेक संस्कृतियाँ":"One India, Many Cultures";
+ document.getElementById("heroText").textContent=hi?"भारत अपनी विविध भाषाओं, त्योहारों, भोजन, पहनावे, संगीत, नृत्य और ऐतिहासिक विरासत के लिए जाना जाता है। आइए भारत की संस्कृति को जानें।":"India is known for its diverse languages, festivals, food, clothing, music, dance and heritage. Let's explore Indian culture.";
+ document.getElementById("search").placeholder=hi?"राज्य या संस्कृति खोजें...":"Search a state or culture...";
+ document.getElementById("stateTitle").textContent=hi?"भारत के 28 राज्य और 8 केंद्रशासित प्रदेश":"India's 28 States and 8 Union Territories";
+ document.getElementById("otherTitle").textContent=hi?"भारत की सांस्कृतिक विरासत":"India's Cultural Heritage";
+ document.getElementById("festivalTitle").textContent=hi?"त्योहार":"Festivals";
+ document.getElementById("festivalText").textContent=hi?"दीवाली, होली, ईद, क्रिसमस, पोंगल, बिहू और ओणम जैसे त्योहार भारत की विविधता दिखाते हैं।":"Festivals like Diwali, Holi, Eid, Christmas, Pongal, Bihu and Onam show India's diversity.";
+ document.getElementById("danceTitle").textContent=hi?"नृत्य और संगीत":"Dance and Music";
+ document.getElementById("danceText").textContent=hi?"भरतनाट्यम, कथक, ओडिसी, कथकली, गरबा और भांगड़ा भारत की प्रसिद्ध कलाएँ हैं।":"Bharatanatyam, Kathak, Odissi, Kathakali, Garba and Bhangra are famous Indian art forms.";
+ document.getElementById("foodTitle").textContent=hi?"भारतीय भोजन":"Indian Food";
+ document.getElementById("foodText").textContent=hi?"भारत में हर क्षेत्र के अपने खास व्यंजन, मसाले और पकाने की परंपराएँ हैं।":"Every region of India has its own dishes, spices and cooking traditions.";
+ document.getElementById("artTitle").textContent=hi?"कला और हस्तशिल्प":"Art and Handicrafts";
+ document.getElementById("artText").textContent=hi?"मधुबनी, वारली, पट्टचित्र, कश्मीर की कढ़ाई और विभिन्न हस्तकलाएँ हमारी विरासत हैं।":"Madhubani, Warli, Pattachitra, Kashmiri embroidery and crafts are part of our heritage.";
+ document.getElementById("aboutText").textContent=hi?"India Culture का उद्देश्य भारत की संस्कृति, परंपराओं और विरासत के बारे में जानकारी देना है। यह एक शैक्षिक वेबसाइट है।":"India Culture aims to share information about India's culture, traditions and heritage. This is an educational website.";
+ document.getElementById("footerText").textContent=hi?"भारत की संस्कृति • हमारी पहचान":"Indian Culture • Our Identity";
+ render();
+}
+document.getElementById("search").addEventListener("input",render);
+render();
+</script>
+</body>
+</html>
